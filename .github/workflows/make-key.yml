@@ -1,0 +1,9 @@
+name: Crear clave (una sola vez)
+on: workflow_dispatch
+jobs:
+  clave:
+    runs-on: ubuntu-latest
+    steps:
+      - run: openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:2048 -out key.pem
+      - uses: actions/upload-artifact@v4
+        with: { name: clave-privada, path: key.pem, retention-days: 1 }

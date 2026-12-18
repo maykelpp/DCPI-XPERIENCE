@@ -1,0 +1,64 @@
+{
+ "manifest_version": 3,
+ "name": "DCPI Theme",
+ "version": "1.0",
+ "theme": {
+  "colors": {
+   "frame": [
+    12,
+    6,
+    10
+   ],
+   "frame_inactive": [
+    18,
+    14,
+    18
+   ],
+   "toolbar": [
+    38,
+    10,
+    22
+   ],
+   "tab_text": [
+    255,
+    255,
+    255
+   ],
+   "tab_background_text": [
+    214,
+    150,
+    175
+   ],
+   "bookmark_text": [
+    255,
+    220,
+    230
+   ],
+   "toolbar_button_icon": [
+    255,
+    43,
+    110
+   ],
+   "omnibox_background": [
+    16,
+    6,
+    11
+   ],
+   "omnibox_text": [
+    255,
+    235,
+    240
+   ],
+   "ntp_background": [
+    10,
+    6,
+    9
+   ],
+   "ntp_text": [
+    255,
+    235,
+    240
+   ]
+  }
+ }
+}
